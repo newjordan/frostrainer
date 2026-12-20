@@ -1,5 +1,6 @@
 {
   "name": "cpu-coach-harness",
+  "license": "SEE LICENSE IN LICENSE",
   "version": "0.1.0",
   "description": "Portable CPU coaching harness for FEN-in, UCI-out chess engines.",
   "private": true,
